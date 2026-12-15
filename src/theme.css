@@ -1,0 +1,77 @@
+/* Bodhayani: ink-blue focus, paper-like light surfaces, saffron kept for emphasis. */
+:root {
+  --background: #fffaf0;
+  --foreground: #172943;
+  --card: #fffdf8;
+  --card-foreground: #172943;
+  --popover: #fffdf8;
+  --popover-foreground: #172943;
+  --primary: #183754;
+  --primary-foreground: #fffaf0;
+  --secondary: #f2ead9;
+  --secondary-foreground: #172943;
+  --muted: #f2ead9;
+  --muted-foreground: #525f6b;
+  --accent: #d98720;
+  --accent-foreground: #172943;
+  --destructive: #a33328;
+  --border: #d9cfba;
+  --input: #c9bdab;
+  --ring: #a55c13;
+
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Hind Siliguri', system-ui, sans-serif;
+  --font-label: 'Hind Siliguri', system-ui, sans-serif;
+
+  --radius: 0.875rem;
+  --radius-panel: min(var(--radius), 1.25rem);
+  --shadow: 0 2px 6px color-mix(in oklch, var(--foreground) 8%, transparent), 0 18px 45px color-mix(in oklch, var(--foreground) 10%, transparent);
+
+  --hero-size: clamp(2.55rem, 4.95vw, 4.25rem);
+  --hero-mobile: clamp(2.7rem, 9.5vw, 3.6rem);
+  --heading-tracking: -0.035em;
+  --heading-line: 1.08;
+  --heading-weight: 600;
+  --body-size: 1rem;
+  --body-line: 1.65;
+
+  --content-width: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4rem, 8vw, 6rem);
+  --layout-gap: 2rem;
+  --motion-fast: 180ms;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+  --font-label: var(--font-label);
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
+  --radius-sm: max(0px, calc(var(--radius-panel) - 4px));
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius-panel);
+  --radius-xl: calc(var(--radius-panel) + 4px);
+  --shadow-raised: var(--shadow);
+  --spacing-gutter: var(--gutter);
+  --spacing-section: var(--section-space);
+  --spacing-layout: var(--layout-gap);
+  --container-content: var(--content-width);
+}

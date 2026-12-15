@@ -1,0 +1,17 @@
+Bodhayani Coaching Center website — free hosting guide
+
+এই প্রজেক্টটি React + Vite ওয়েবসাইট, Google AppSheet-এ source code paste করে চালানো যাবে না। ফ্রি হোস্ট করতে নিচের ধাপগুলো অনুসরণ করুন:
+
+1. প্রজেক্টের সব ফাইল GitHub-এ একটি repository-তে upload করুন। package.json, pnpm-lock.yaml, src/, public/ এবং config ফাইলগুলো রাখুন।
+2. Netlify বা Vercel-এ account খুলে GitHub repository-টি import করুন। এই দুটিতেই সাধারণত free tier থাকে; বর্তমান সীমা ও শর্ত তাদের pricing page-এ দেখে নেবেন।
+3. Build command দিন: pnpm build
+4. Publish/output directory দিন: dist
+5. যদি pnpm install auto-detect না হয়, install command দিন: pnpm install
+6. Deploy চাপুন। deploy সফল হলে সেবাটি একটি public URL দেবে; সেটি share করতে পারবেন। নিজের domain চাইলে আলাদাভাবে কিনতে হতে পারে।
+
+গুরুত্বপূর্ণ: contact form এখন শুধু browser-এ তথ্য যাচাই করে; এটি enquiry পাঠায় বা সংরক্ষণ করে না। সত্যিকারের submission পেতে পরবর্তীতে backend বা Google Form সংযোগ করতে হবে।
+
+এটি Vite single-page app। /contact সরাসরি খুললে host-এ route fallback বা rewrite দরকার হতে পারে। Netlify ব্যবহার করলে public/_redirects ফাইলে এই লাইনটি যোগ করুন:
+/* /index.html 200
+
+Vercel-এ সাধারণত Vite framework preset নির্বাচন করলেই routing setup হয়; প্রয়োজনে Vercel-এর বর্তমান SPA rewrite নির্দেশনা অনুসরণ করুন।
