@@ -16,6 +16,7 @@ export default function App() {
       <Routes>
         <Route index element={<><Meta title="Bodhayani Coaching Center | Online & Offline Classes" description="Explore competitive exam, NEET and JEE preparation, school syllabus support, Spoken English and Computer classes at Bodhayani Coaching Center." /><Home /></>} />
         <Route path="contact" element={<><Meta title="Course Enquiry | Bodhayani Coaching Center" description="Enquire about competitive exam preparation, NEET and JEE, school support, Spoken English or Computer classes at Bodhayani Coaching Center." /><Contact /></>} />
+        <Route path="courses" element={<><Meta title="Courses | Bodhayani Coaching Center" description="Explore competitive exam, NEET and JEE preparation, school syllabus support, Spoken English and Computer classes at Bodhayani Coaching Center." /><Home /></>} />
         <Route path="*" element={<><Meta title="Not found" description="This page does not exist." /><NotFound /></>} />
       </Routes>
     </Suspense>
