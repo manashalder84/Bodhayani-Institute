@@ -56,7 +56,7 @@ export default function Home() {
             </div>
             <div className="relative mx-auto w-full max-w-2xl lg:ml-auto">
               <div className="absolute -inset-4 rounded-[2rem] bg-background/80 sm:-inset-6" aria-hidden="true" />
-              <img className="relative aspect-[4/3] w-full rounded-panel object-cover shadow-raised" src="/images/classroom-whiteboard.webp" width="1200" height="800" alt="A teacher works through mathematics on a classroom whiteboard with students nearby" />
+              <img className="relative aspect-[4/3] w-full rounded-panel object-cover shadow-raised" src="./images/classroom-whiteboard.webp" width="1200" height="800" alt="A teacher works through mathematics on a classroom whiteboard with students nearby" />
               <div className="absolute bottom-4 left-4 max-w-[calc(100%-2rem)] rounded-panel bg-primary px-5 py-4 text-primary-foreground shadow-raised sm:bottom-6 sm:left-6 sm:px-6"><p className="text-xs font-semibold tracking-wide opacity-75">LEARN WITH PURPOSE</p><p className="mt-1 font-display text-lg font-semibold">Concepts first. Progress follows.</p></div>
             </div>
           </div>
